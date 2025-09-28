@@ -1,0 +1,21 @@
+{
+  "texts": {
+    "headline": "VIP Channel",
+    "start_price": "Harga mulai Rp23.000/bulan",
+    "prompt_choose": "Silakan pilih paket pembayaran VIP. Start 1 bulan.",
+    "summary_template": "Durasi: {months} bulan\nPerkiraan berakhir: {end_date}\nTotal: {total_formatted}",
+    "pay_info_template": "Nominal unik: {amount}\nKey: {key}{qr_part}",
+    "qr_line_template": "\nQR/URL: {qr}",
+    "renewal_reminder": "Masa aktif akan berakhir pada {end_date}. Perpanjang sekarang agar tetap akses VIP.",
+    "expired_notice": "Masa aktif kamu telah berakhir. Silakan perpanjang untuk bergabung kembali."
+  },
+  "buttons": {
+    "unit": "Bulan",
+    "minus": "\u22121",
+    "plus": "+1",
+    "cancel": "Batalkan \u274c",
+    "continue": "Lanjutkan \u2705",
+    "renew": "Perpanjang \ud83d\udd04"
+  },
+  "auto_generate_on_select": false
+}
